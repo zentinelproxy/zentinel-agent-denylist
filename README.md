@@ -115,7 +115,7 @@ Downloads the release binary pinned in Zentinel's bundle lock and installs it as
 Tarballs for `linux-x86_64`, `linux-aarch64` and `darwin-aarch64` are attached to each [release](https://github.com/zentinelproxy/zentinel-agent-denylist/releases):
 
 ```bash
-VERSION=0.4.0
+VERSION=0.4.1
 PLATFORM=linux-x86_64   # or linux-aarch64, darwin-aarch64
 curl -fsSL -o zentinel-denylist-agent.tar.gz \
   "https://github.com/zentinelproxy/zentinel-agent-denylist/releases/download/v${VERSION}/zentinel-denylist-agent-${VERSION}-${PLATFORM}.tar.gz"
